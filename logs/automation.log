@@ -1,0 +1,59 @@
+2026-04-15 01:02:59 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\hutas\eclipse-workspace\Openkartv2.0\testng.xml
+
+2026-04-15 01:04:18 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\hutas\eclipse-workspace\Openkartv2.0\crossbrowsertestng.xml
+
+2026-04-15 01:06:41 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\hutas\eclipse-workspace\Openkartv2.0\crossbrowsertestng.xml
+
+2026-04-15 01:07:37 INFO  TC_002_LoginTest:19 - ------TestCase Started------------
+2026-04-15 01:07:42 INFO  TC_002_LoginTest:19 - ------TestCase Started------------
+2026-04-15 01:07:43 INFO  TC_002_LoginTest:19 - ------TestCase Started------------
+2026-04-15 01:07:52 INFO  TC_001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-04-15 01:07:53 INFO  TC_001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-04-15 01:07:57 INFO  TC_001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-04-15 01:07:57 INFO  TC_001_AccountRegistrationTest:28 - Providing customer details...
+2026-04-15 01:07:58 INFO  TC_002_LoginTest:19 - ------TestCase Started------------
+2026-04-15 01:08:20 INFO  TC_001_AccountRegistrationTest:42 - Validating expected message..
+2026-04-15 01:08:20 INFO  TC_001_AccountRegistrationTest:47 - Test passed
+2026-04-15 01:08:20 INFO  TC_001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2026-04-15 01:08:20 INFO  TC_002_LoginTest:42 - -------TestCase ended----------
+2026-04-15 01:08:25 INFO  TC_002_LoginTest:42 - -------TestCase ended----------
+2026-04-15 01:08:25 INFO  TC_002_LoginTest:42 - -------TestCase ended----------
+2026-04-15 01:08:39 INFO  TC_002_LoginTest:42 - -------TestCase ended----------
+2026-04-15 01:08:52 INFO  TC_001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-04-15 01:08:52 INFO  TC_001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-04-15 01:08:58 INFO  TC_001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-04-15 01:08:58 INFO  TC_001_AccountRegistrationTest:28 - Providing customer details...
+2026-04-15 01:09:01 INFO  TC_001_AccountRegistrationTest:42 - Validating expected message..
+2026-04-15 01:09:01 INFO  TC_001_AccountRegistrationTest:47 - Test passed
+2026-04-15 01:09:01 INFO  TC_001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2026-04-15 01:09:11 INFO  TC_001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-04-15 01:09:11 INFO  TC_001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-04-15 01:09:17 INFO  TC_001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-04-15 01:09:17 INFO  TC_001_AccountRegistrationTest:28 - Providing customer details...
+2026-04-15 01:09:19 INFO  TC_001_AccountRegistrationTest:42 - Validating expected message..
+2026-04-15 01:09:19 INFO  TC_001_AccountRegistrationTest:47 - Test passed
+2026-04-15 01:09:19 INFO  TC_001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2026-04-15 01:09:37 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\hutas\eclipse-workspace\Openkartv2.0\testng.xml
+
+2026-04-15 01:09:45 INFO  TC_002_LoginTest:19 - ------TestCase Started------------
+2026-04-15 01:09:52 INFO  TC_002_LoginTest:42 - -------TestCase ended----------
+2026-04-15 01:30:58 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\hutas\eclipse-workspace\Openkartv2.0\testng.xml
+
+2026-04-15 01:31:08 INFO  TC_002_LoginTest:19 - ------TestCase Started------------
+2026-04-15 01:31:16 INFO  TC_002_LoginTest:42 - -------TestCase ended----------
+2026-04-15 01:32:42 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\hutas\eclipse-workspace\Openkartv2.0\testng.xml
+
+2026-04-15 01:32:56 INFO  TC_002_LoginTest:19 - ------TestCase Started------------
+2026-04-15 01:33:05 INFO  TC_002_LoginTest:42 - -------TestCase ended----------
+2026-04-15 01:50:54 INFO  TC_002_LoginTest:19 - ------TestCase Started------------
+2026-04-15 01:51:00 INFO  TC_002_LoginTest:42 - -------TestCase ended----------
+2026-04-15 02:09:08 INFO  TC_002_LoginTest:19 - ------TestCase Started------------
+2026-04-15 02:09:15 INFO  TC_002_LoginTest:42 - -------TestCase ended----------
+2026-04-15 02:20:21 INFO  TC_002_LoginTest:19 - ------TestCase Started------------
+2026-04-15 02:20:28 INFO  TC_002_LoginTest:42 - -------TestCase ended----------
